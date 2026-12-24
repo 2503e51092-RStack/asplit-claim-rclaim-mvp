@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this ML-only ASPLIT + CLAIM + RCLAIM MVP, please cite it separately from the frozen CLAIM v2.6.2 DOI."
+title: "ASPLIT + CLAIM + RCLAIM ML Hypothesis Gate MVP (v0.2.0)"
+version: 0.2.0
+date-released: 2026-12-25
+license: MIT
+authors:
+  - family-names: Pasha
+    given-names: Mohammad
+    orcid: "https://orcid.org/0000-0002-0596-1682"
+  - family-names: Shaik
+    given-names: Mohammed Ali
+    orcid: "https://orcid.org/0000-0002-5520-0830"
+repository-code: "https://github.com/2503e51092-RStack/asplit-claim-rclaim-mvp"
+abstract: "Standalone ML-only hypothesis-testing gate (text_guardrails=False) combining outcome-blind ASPLIT pre-lock pruning, exact integer CLAIM certification, and non-certifying RCLAIM lantern diagnostics, decoupled from the frozen CLAIM v2.6.2 DOI."

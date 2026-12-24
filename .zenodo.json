@@ -1,0 +1,31 @@
+{
+  "title": "ASPLIT + CLAIM + RCLAIM ML Hypothesis Gate MVP (v0.2.0)",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "description": "Standalone ML-only hypothesis-testing gate (text_guardrails=False) with pre-lock outcome-blind ASPLIT pruning, exact integer CLAIM lock gate, and non-certifying RCLAIM lantern diagnostics. Separate from the frozen CLAIM v2.6.2 release to preserve DOI provenance.",
+  "creators": [
+    {
+      "name": "Pasha, Mohammad",
+      "orcid": "0000-0002-0596-1682"
+    },
+    {
+      "name": "Shaik, Mohammed Ali",
+      "orcid": "0000-0002-5520-0830"
+    }
+  ],
+  "keywords": [
+    "hypothesis testing",
+    "pre-registration",
+    "FWER",
+    "ASPLIT",
+    "RCLAIM",
+    "ML evaluation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/2503e51092-RStack/CLAIM",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
