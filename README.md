@@ -1,5 +1,5 @@
 # ASPLIT + CLAIM + RCLAIM — ML Hypothesis Gate (`v0.2.0`)
-
+[![DOI](https://zenodo.org/badge/github/1510503713.svg)](https://doi.org/10.5281/zenodo.25611813)
 A statistically pure, zero-shadowing hypothesis-testing repository for tabular, temporal, and grouped ML evaluation (`text_guardrails=False`). Runs cleanly in **Google Colab**, **Kaggle Notebooks** (including offline mode), or locally.
 
 > **Scope Notice:** This repository audits **pre-split** ML prediction CSVs (`cal`, `test`, optional `ood`). Full ASPLIT data-carve/buffer materialization is separate. The bundled `data/sample_ml_predictions.csv` is a **SYNTHETIC DEMO FIXTURE** built to exercise all 4 gate branches and is not an empirical ML benchmark.
